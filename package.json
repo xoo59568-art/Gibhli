@@ -1,0 +1,13 @@
+{
+  "name": "ghibli-generator",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "to-ghibli.js",
+  "scripts": {
+    "start": "node to-ghibli.js"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "form-data": "^4.0.4"
+  }
+}
