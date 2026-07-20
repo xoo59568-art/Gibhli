@@ -1,24 +1,14 @@
 {
-  "name": "ytmp3-downloader",
+  "name": "removebg-api",
   "version": "1.0.0",
-  "description": "YouTube MP3 Search & Downloader",
   "type": "module",
-  "main": "ytmp3.js",
   "scripts": {
-    "start": "node ytmp3.js"
+    "start": "node index.js"
   },
-  "keywords": [
-    "youtube",
-    "ytmp3",
-    "downloader",
-    "nodejs"
-  ],
-  "author": "Your Name",
-  "license": "MIT",
   "dependencies": {
     "axios": "^1.11.0",
-    "axios-cookiejar-support": "^6.0.4",
-    "crypto-js": "^4.2.0",
-    "tough-cookie": "^5.1.2"
+    "express": "^5.1.0",
+    "form-data": "^4.0.4",
+    "uuid": "^11.1.0"
   }
 }
